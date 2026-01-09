@@ -1,0 +1,36 @@
+# Media Processor - Sample & Output (too heavy for git)
+_workflows/media-processor/input/
+_workflows/media-processor/output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Node (if adding web later)
+node_modules/
